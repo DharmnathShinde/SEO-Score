@@ -1,0 +1,10 @@
+{
+  "name": "code2project-blog-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SEO + GEO blog post generator with secure server-side keys and one-click GitHub publishing.",
+  "engines": {
+    "node": ">=18"
+  }
+}
